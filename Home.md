@@ -1,12 +1,8 @@
 Welcome to the Pradeep wiki!
-Name =vikas
-Adress= Bagalakot
-Hobby= playing games
+|SL no | Name | Hobby | Adress |
 
-Name= sheshnag
-Adress= hubli
-Hobby= playing games
 
-Name =omkar
-Adress= Gadag
-Hobby= playing games
+|----- | ------ | ------- | 
+| 1 | vikas | playing | bagalakot |
+| 2 | sheshag | playing | hubli |
+| 3 | omkar | playing | Gadag |
